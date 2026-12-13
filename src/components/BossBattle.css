@@ -1,0 +1,136 @@
+
+.boss-section {
+  padding: 90px 7%;
+  background: linear-gradient(180deg, #070817, #130d25);
+}
+
+.boss-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.boss-heading > span {
+  color: var(--secondary);
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.boss-heading h2 {
+  font-size: 40px;
+  margin: 18px 0;
+}
+
+.boss-heading h2 span {
+  color: var(--primary);
+}
+
+.boss-heading p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.boss-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.boss-card {
+  padding: 28px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  transition: 0.3s ease;
+}
+
+.boss-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 35px rgba(183, 122, 255, 0.15);
+}
+
+.boss-card.blue {
+  border-color: rgba(91, 170, 255, 0.3);
+}
+
+.boss-card.orange {
+  border-color: rgba(255, 173, 88, 0.3);
+}
+
+.boss-card.is-target-boss {
+  border-color: var(--secondary);
+  box-shadow: 0 0 28px rgba(255, 173, 88, 0.18);
+}
+
+.boss-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.boss-icon {
+  font-size: 40px;
+}
+
+.boss-difficulty {
+  color: var(--secondary);
+  font-size: 11px;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: rgba(255, 173, 88, 0.1);
+}
+
+.boss-card h3 {
+  color: white;
+  font-size: 25px;
+  margin: 25px 0 5px;
+}
+
+.boss-card h4 {
+  color: var(--primary);
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.boss-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 30px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.boss-btn {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  background: rgba(183, 122, 255, 0.12);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.boss-btn:hover {
+  background: var(--primary);
+  color: #160c28;
+}
+
+@media (max-width: 850px) {
+  .boss-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .boss-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .boss-heading h2 {
+    font-size: 30px;
+  }
+}

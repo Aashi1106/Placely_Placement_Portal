@@ -1,0 +1,290 @@
+
+.code-workspace {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+  color: #fff;
+}
+
+.back-button {
+  padding: 12px 20px;
+  margin-bottom: 30px;
+  background: transparent;
+  color: #b77aff;
+  border: 1px solid #b77aff;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-button:hover {
+  background: #b77aff;
+  color: #fff;
+}
+
+.workspace-heading,
+.problem-description,
+.editor-section {
+  background: #171632;
+  border: 1px solid rgba(183, 122, 255, 0.2);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 22px;
+}
+
+.workspace-heading {
+  padding: 25px;
+}
+
+.workspace-heading h2 {
+  font-size: 27px;
+  margin: 0 0 12px;
+}
+
+.workspace-heading p {
+  color: #aaa6c1;
+  margin: 12px 0;
+}
+
+.workspace-meta {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: #aaa6c1;
+  font-size: 13px;
+}
+
+.original-problem-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #b77aff;
+  text-decoration: none;
+}
+
+.original-problem-link:hover {
+  text-decoration: underline;
+}
+
+.level-tag {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  background: rgba(183, 122, 255, 0.15);
+  color: #c99aff;
+}
+
+.level-tag.easy {
+  color: #5de0a0;
+  background: rgba(93, 224, 160, 0.12);
+}
+
+.level-tag.medium {
+  color: #ffbd69;
+  background: rgba(255, 189, 105, 0.12);
+}
+
+.level-tag.hard {
+  color: #ff7777;
+  background: rgba(255, 119, 119, 0.12);
+}
+
+.problem-description {
+  padding: 25px;
+}
+
+.problem-description h2 {
+  color: #b77aff;
+  margin: 0 0 20px;
+  font-size: 23px;
+}
+
+.statement-message,
+.statement-error {
+  color: #aaa6c1;
+  font-size: 15px;
+}
+
+.statement-error,
+.error-output {
+  color: #ff7777;
+}
+
+.statement-content {
+  color: #e5e3ef;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.statement-content p {
+  margin: 12px 0;
+}
+
+.statement-content h1,
+.statement-content h2,
+.statement-content h3 {
+  color: #d5b4ff;
+  margin: 22px 0 12px;
+}
+
+.statement-content pre {
+  background: #0b0b1c;
+  border: 1px solid rgba(183, 122, 255, 0.15);
+  padding: 15px;
+  border-radius: 9px;
+  overflow-x: auto;
+}
+
+.statement-content code {
+  background: rgba(183, 122, 255, 0.12);
+  color: #d5b4ff;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+.statement-content pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.statement-content ul,
+.statement-content ol {
+  padding-left: 25px;
+}
+
+.statement-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+.editor-section {
+  padding-bottom: 22px;
+}
+
+.editor-header {
+  padding: 20px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.editor-header h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.editor-header select {
+  background: #0b0b1c;
+  color: #fff;
+  border: 1px solid #b77aff;
+  padding: 11px 15px;
+  border-radius: 9px;
+  outline: none;
+}
+
+.editor-header select option {
+  background: #171632;
+}
+
+.custom-input-section,
+.output-section {
+  padding: 20px 25px 0;
+}
+
+.custom-input-section h3,
+.output-section h3 {
+  margin: 0 0 13px;
+  font-size: 17px;
+}
+
+.custom-input-section textarea {
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  min-height: 100px;
+  padding: 14px;
+  background: #0b0b1c;
+  border: 1px solid rgba(183, 122, 255, 0.25);
+  border-radius: 9px;
+  color: #fff;
+  font-family: monospace;
+  outline: none;
+}
+
+.custom-input-section textarea:focus {
+  border-color: #b77aff;
+}
+
+.run-section {
+  padding: 20px 25px 0;
+}
+
+.run-button {
+  padding: 12px 25px;
+  background: #a65df5;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.run-button:hover {
+  background: #8e42df;
+}
+
+.run-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.code-output,
+.error-output {
+  background: #0b0b1c;
+  border: 1px solid rgba(183, 122, 255, 0.2);
+  border-radius: 9px;
+  padding: 15px;
+  min-height: 65px;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  color: #a8e6bd;
+  font-family: monospace;
+  line-height: 1.6;
+}
+
+.error-output {
+  color: #ff7777;
+}
+
+@media (max-width: 768px) {
+  .code-workspace {
+    width: 95%;
+  }
+
+  .workspace-heading,
+  .problem-description {
+    padding: 18px;
+  }
+
+  .workspace-heading h2 {
+    font-size: 22px;
+  }
+
+  .editor-header {
+    padding: 16px;
+  }
+
+  .editor-header h2 {
+    font-size: 18px;
+  }
+
+  .custom-input-section,
+  .output-section,
+  .run-section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}

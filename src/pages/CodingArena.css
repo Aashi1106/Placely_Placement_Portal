@@ -1,0 +1,319 @@
+
+.coding-arena {
+  min-height: 100vh;
+  padding: 55px 8%;
+  background: #070817;
+  color: white;
+}
+
+.coding-arena > h1 {
+  text-align: center;
+  font-size: 40px;
+  background: linear-gradient(90deg, #b77aff, #ffad58);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.coding-arena > p {
+  text-align: center;
+  color: #aaa6c1;
+  margin: 12px 0 40px;
+}
+
+.arena-content {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.arena-content h2 {
+  font-size: 21px;
+  margin-bottom: 18px;
+}
+
+.problem-search {
+  width: 100%;
+  padding: 15px 18px;
+  background: #171632;
+  color: white;
+  border: 1px solid rgba(183,122,255,.25);
+  border-radius: 12px;
+  outline: none;
+  margin-bottom: 35px;
+  font-size: 15px;
+}
+
+.problem-search:focus {
+  border-color: #b77aff;
+}
+
+.problem-search::placeholder {
+  color: #77738e;
+}
+
+/* Topics */
+
+
+/* Explore Topics */
+
+.topic-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+  gap: 13px;
+  margin: 22px 0 40px;
+  max-height: 260px;
+  overflow-y: auto;
+  padding: 5px 5px 12px;
+}
+
+.topic-list button {
+  position: relative;
+  background: linear-gradient(145deg, #1b1938, #151329);
+  color: #aaa6c1;
+  border: 1px solid rgba(183,122,255,0.16);
+  border-radius: 12px;
+  padding: 17px 14px;
+  min-height: 58px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  overflow-wrap: anywhere;
+}
+
+.topic-list button::before {
+  content: "✦";
+  color: #b77aff;
+  margin-right: 9px;
+}
+
+.topic-list button:hover {
+  background: #292044;
+  border-color: #b77aff;
+  color: white;
+  transform: translateY(-3px);
+}
+
+.topic-list button.active-topic {
+  background: linear-gradient(135deg, #633b91, #382451);
+  border-color: #b77aff;
+  color: white;
+  box-shadow: 0 5px 18px rgba(183,122,255,0.15);
+}
+
+/* Scrollbar */
+
+.topic-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.topic-list::-webkit-scrollbar-thumb {
+  background: #7545a8;
+  border-radius: 10px;
+}
+
+@media (max-width: 550px) {
+  .topic-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+.topic-list button:hover,
+.topic-list button.active-topic {
+  background: #7545a8;
+  color: white;
+  border-color: #b77aff;
+}
+
+/* Difficulty */
+
+.difficulty-section {
+  margin-bottom: 38px;
+}
+
+.difficulty-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.difficulty-btn {
+  padding: 10px 23px;
+  border-radius: 9px;
+  border: 1px solid #34304e;
+  background: #171632;
+  color: #aaa6c1;
+  cursor: pointer;
+}
+
+.difficulty-btn.active {
+  color: white;
+  border-color: #b77aff;
+  background: #7545a8;
+}
+
+.difficulty-btn.easy {
+  --level-color: #38c98a;
+}
+
+.difficulty-btn.medium {
+  --level-color: #ffad58;
+}
+
+.difficulty-btn.hard {
+  --level-color: #ff6b81;
+}
+
+.difficulty-btn.easy:not(.active),
+.difficulty-btn.medium:not(.active),
+.difficulty-btn.hard:not(.active) {
+  color: var(--level-color);
+}
+
+/* Problem heading */
+
+.problem-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.problem-heading span {
+  color: #aaa6c1;
+  font-size: 13px;
+}
+
+/* Problem Cards */
+
+.problem-list {
+  display: grid;
+  gap: 15px;
+}
+
+.problem-card {
+  background: #171632;
+  border: 1px solid rgba(183,122,255,.16);
+  border-radius: 15px;
+  padding: 22px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  transition: .25s;
+}
+
+.problem-card:hover {
+  border-color: #b77aff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(183,122,255,.1);
+}
+
+.problem-info h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.problem-info p {
+  color: #aaa6c1;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.problem-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.problem-tags span {
+  background: #292443;
+  color: #c7a6f5;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+}
+
+.problem-action {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.level-tag {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 11px;
+  border-radius: 7px;
+}
+
+.level-tag.easy {
+  background: rgba(56,201,138,.13);
+  color: #38c98a;
+}
+
+.level-tag.medium {
+  background: rgba(255,173,88,.13);
+  color: #ffad58;
+}
+
+.level-tag.hard {
+  background: rgba(255,107,129,.13);
+  color: #ff6b81;
+}
+
+.level-tag.unrated {
+  background: #292443;
+  color: #aaa6c1;
+}
+
+.problem-action button {
+  background: #7545a8;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 16px;
+  cursor: pointer;
+}
+
+.problem-action button:hover {
+  background: #9861d0;
+}
+
+.no-problems {
+  text-align: center;
+  color: #aaa6c1;
+  padding: 35px;
+  background: #171632;
+  border-radius: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+  .coding-arena {
+    padding: 40px 5%;
+  }
+
+  .coding-arena > h1 {
+    font-size: 32px;
+  }
+
+  .problem-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .problem-action {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .problem-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

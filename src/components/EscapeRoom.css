@@ -1,0 +1,356 @@
+
+.escape-section {
+  padding: 90px 7%;
+  background: #0b091c;
+}
+
+.escape-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.escape-heading > span {
+  color: var(--secondary);
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.escape-heading h2 {
+  font-size: 40px;
+  margin: 18px 0;
+}
+
+.escape-heading h2 span {
+  color: var(--primary);
+}
+
+.escape-heading p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.escape-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 35px 45px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: linear-gradient(110deg, #21163c, #17132c);
+  margin-bottom: 30px;
+  overflow: hidden;
+}
+
+.escape-banner-content {
+  max-width: 550px;
+}
+
+.escape-label {
+  color: var(--secondary);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.escape-banner h3 {
+  color: white;
+  font-size: 28px;
+  margin: 15px 0;
+}
+
+.escape-banner p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.escape-reward {
+  color: var(--secondary);
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+.escape-illustration {
+  font-size: 110px;
+  filter: drop-shadow(0 0 25px rgba(183, 122, 255, 0.4));
+  animation: escapeFloat 3s ease-in-out infinite;
+}
+
+.escape-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.escape-card {
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.escape-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--primary);
+}
+
+.escape-card.orange {
+  border-color: rgba(255, 173, 88, 0.3);
+}
+
+.escape-card.blue {
+  border-color: rgba(91, 170, 255, 0.3);
+}
+
+.escape-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.escape-card-top > span:first-child {
+  font-size: 38px;
+}
+
+.escape-lock {
+  font-size: 20px;
+}
+
+.escape-card h3 {
+  color: white;
+  margin: 22px 0 10px;
+  font-size: 19px;
+}
+
+.escape-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 65px;
+}
+
+.escape-meta {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  color: var(--secondary);
+  font-size: 11px;
+  margin: 22px 0;
+}
+
+.escape-btn {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  background: rgba(183, 122, 255, 0.12);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.escape-btn:hover {
+  background: var(--primary);
+  color: #160c28;
+}
+
+@keyframes escapeFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@media (max-width: 850px) {
+  .escape-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .escape-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .escape-banner {
+    padding: 25px;
+  }
+
+  .escape-illustration {
+    font-size: 65px;
+  }
+
+  .escape-heading h2 {
+    font-size: 30px;
+  }
+}
+
+.escape-active-room {
+  max-width: 850px;
+  margin: 35px auto 0;
+}
+
+.escape-back-btn {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 25px;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin-bottom: 22px;
+}
+
+.escape-back-btn:hover {
+  color: white;
+  border-color: var(--primary);
+}
+
+.escape-question-box {
+  padding: 35px;
+  background: #171632;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  color: white;
+}
+
+.escape-question-box h2 {
+  margin: 18px 0;
+}
+
+.escape-progress {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 25px 0;
+}
+
+.escape-progress-track {
+  height: 7px;
+  background: #302b49;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.escape-progress-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 10px;
+  transition: width 0.3s;
+}
+
+.escape-question-content h3 {
+  font-size: 19px;
+  line-height: 1.6;
+  margin: 25px 0;
+}
+
+.escape-options {
+  display: grid;
+  gap: 12px;
+}
+
+.escape-option {
+  width: 100%;
+  text-align: left;
+  padding: 15px;
+  color: white;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.escape-option:hover,
+.escape-option.selected {
+  border-color: var(--primary);
+  background: rgba(183,122,255,0.12);
+}
+
+.escape-option.correct {
+  border-color: #36c98f;
+  background: rgba(54,201,143,0.12);
+}
+
+.escape-option.wrong {
+  border-color: #ff6262;
+  background: rgba(255,98,98,0.12);
+}
+
+.escape-option:disabled {
+  cursor: default;
+}
+
+.escape-feedback {
+  margin-top: 20px;
+  color: var(--secondary);
+  line-height: 1.6;
+}
+
+.escape-question-actions {
+  margin-top: 25px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.escape-action-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: var(--primary);
+  color: #160c28;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.escape-action-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.escape-hr-input {
+  width: 100%;
+  min-height: 130px;
+  resize: vertical;
+  padding: 15px;
+  background: rgba(255,255,255,0.04);
+  color: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font: inherit;
+  outline: none;
+}
+
+.escape-hr-input:focus {
+  border-color: var(--primary);
+}
+
+.escape-hr-input:disabled {
+  opacity: 0.7;
+}
+
+.escape-result {
+  text-align: center;
+  padding: 25px 0;
+}
+
+.escape-result h2 {
+  color: var(--secondary);
+}
+
+.escape-result p {
+  color: var(--muted);
+  margin: 15px 0 25px;
+}
+
+@media (max-width: 550px) {
+  .escape-question-box {
+    padding: 22px;
+  }
+
+  .escape-question-content h3 {
+    font-size: 16px;
+  }
+}
