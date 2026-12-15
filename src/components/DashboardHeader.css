@@ -1,0 +1,205 @@
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  border-bottom: 1px solid var(--border);
+  background: #0c0b20;
+  gap: 20px;
+}
+
+.header-subtitle {
+  color: var(--primary);
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+}
+
+.header-left h2 {
+  color: white;
+  font-size: 23px;
+  margin: 0;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.dashboard-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #171632;
+  padding: 11px 15px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.dashboard-search input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  width: 170px;
+}
+
+.dashboard-search input::placeholder {
+  color: var(--muted);
+}
+
+.notification-btn {
+  position: relative;
+  background: #171632;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.notification-dot {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 7px;
+  height: 7px;
+  background: #ff765e;
+  border-radius: 50%;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  cursor: pointer;
+}
+
+.profile-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #b77aff, #ffad58);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+}
+
+.profile-info h4 {
+  color: white;
+  font-size: 13px;
+  margin: 0;
+}
+
+.profile-info p {
+  color: var(--muted);
+  font-size: 11px;
+  margin: 4px 0 0;
+}
+
+.profile-arrow {
+  color: white;
+}
+
+@media (max-width: 700px) {
+  .dashboard-header {
+    padding: 15px;
+    flex-wrap: wrap;
+  }
+
+  .dashboard-search {
+    display: none;
+  }
+
+  .header-right {
+    gap: 12px;
+  }
+}
+.profile-dropdown {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  width: 190px;
+  background: #201c3d;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 15px;
+  z-index: 100;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.profile-dropdown h4 {
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.profile-dropdown p {
+  color: white;
+  padding: 10px 5px;
+  font-size: 13px;
+  border-radius: 7px;
+}
+
+.profile-dropdown p:hover {
+  background: rgba(183, 122, 255, 0.15);
+}
+.notification-wrapper {
+  position: relative;
+}
+
+.notification-panel {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  width: 300px;
+  background: #201c3d;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  z-index: 100;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.notification-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.notification-heading h3 {
+  color: white;
+  font-size: 16px;
+}
+
+.notification-heading span {
+  color: var(--secondary);
+  font-size: 11px;
+}
+
+.notification-item {
+  display: flex;
+  gap: 12px;
+  padding: 13px 5px;
+  border-top: 1px solid var(--border);
+}
+
+.notification-item > span {
+  font-size: 22px;
+}
+
+.notification-item h4 {
+  color: white;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.notification-item p {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}

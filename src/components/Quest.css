@@ -1,0 +1,170 @@
+
+.quest-section {
+  padding: 90px 7%;
+  background: #09091c;
+}
+
+.quest-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.quest-tag {
+  color: var(--secondary);
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.quest-header h2 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.quest-header h2 span {
+  color: var(--primary);
+}
+
+.quest-header p {
+  color: var(--muted);
+}
+
+.xp-box {
+  background: linear-gradient(135deg, #21163d, #17132d);
+  border: 1px solid var(--border);
+  padding: 20px 30px;
+  border-radius: 18px;
+  min-width: 180px;
+}
+
+.xp-box > span {
+  color: var(--secondary);
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.xp-box h2 {
+  color: white;
+  font-size: 27px;
+  margin: 10px 0;
+}
+
+.xp-box small {
+  color: var(--muted);
+}
+
+.quest-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.quest-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  transition: 0.3s;
+}
+
+.quest-card:hover {
+  transform: translateX(7px);
+  border-color: var(--primary);
+}
+
+.quest-icon {
+  font-size: 35px;
+  background: #211a3b;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.quest-info {
+  flex: 1;
+}
+
+.quest-title-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.quest-title-row h3 {
+  color: white;
+  margin: 0;
+}
+
+.quest-level {
+  color: var(--secondary);
+  font-size: 11px;
+  background: rgba(255, 173, 88, 0.1);
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.quest-info p {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 10px 0 15px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 7px;
+}
+
+.progress-track {
+  height: 7px;
+  background: #302a45;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #9d63ff, #ffad58);
+  border-radius: 10px;
+}
+
+.quest-reward {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  color: var(--secondary);
+  font-size: 13px;
+  min-width: 85px;
+}
+
+.quest-reward span {
+  font-size: 24px;
+}
+
+@media (max-width: 700px) {
+  .quest-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .quest-card {
+    flex-wrap: wrap;
+  }
+
+  .quest-info {
+    min-width: 180px;
+  }
+
+  .quest-reward {
+    flex-direction: row;
+    margin-left: auto;
+  }
+}
