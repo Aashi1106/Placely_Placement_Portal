@@ -1,0 +1,42 @@
+:root {
+  --bg: #070817;
+  --card-bg: #171632;
+  --primary: #b77aff;
+  --secondary: #ffad58;
+  --text: #ffffff;
+  --muted: #aaa6c1;
+  --border: rgba(168, 123, 255, 0.2);
+  --radius: 18px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+.page-container {
+  padding: 40px 7%;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.primary-btn {
+  background: linear-gradient(110deg, var(--secondary), #ff963f);
+  color: #25152a;
+  border: none;
+  border-radius: 30px;
+  padding: 13px 24px;
+  cursor: pointer;
+}
+
+.glass-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+}
