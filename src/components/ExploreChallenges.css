@@ -1,0 +1,124 @@
+
+.explore-section {
+  padding: 80px 8%;
+  background: #100d24;
+}
+
+.explore-heading {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 45px;
+}
+
+.explore-heading > span {
+  color: var(--secondary);
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.explore-heading h2 {
+  font-size: 38px;
+  margin: 15px 0;
+  color: var(--text);
+}
+
+.explore-heading h2 span {
+  color: var(--primary);
+}
+
+.explore-heading p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.explore-card {
+  padding: 25px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  transition: 0.3s ease;
+}
+
+.explore-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--primary);
+  box-shadow: 0 10px 30px rgba(183, 122, 255, 0.12);
+}
+
+.explore-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.explore-icon {
+  font-size: 34px;
+}
+
+.explore-tag {
+  color: var(--secondary);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.explore-card h3 {
+  color: var(--text);
+  font-size: 21px;
+  margin: 22px 0 10px;
+}
+
+.explore-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 65px;
+}
+
+.explore-card button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 25px;
+  background: rgba(183, 122, 255, 0.12);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.explore-card button:hover {
+  background: var(--primary);
+  color: #160c28;
+}
+
+.explore-card.orange {
+  border-color: rgba(255, 173, 88, 0.3);
+}
+
+.explore-card.blue {
+  border-color: rgba(91, 170, 255, 0.3);
+}
+
+@media (max-width: 850px) {
+  .explore-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .explore-section {
+    padding: 60px 6%;
+  }
+
+  .explore-heading h2 {
+    font-size: 30px;
+  }
+}
