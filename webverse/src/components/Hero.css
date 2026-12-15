@@ -1,0 +1,269 @@
+
+/* Main Hero Section */
+.hero-section {
+  min-height: 620px;
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background:
+    radial-gradient(circle at 80% 50%, #211b45, transparent 35%),
+    var(--bg);
+  overflow: hidden;
+}
+
+/* Left Content */
+.hero-content {
+  flex: 1;
+  max-width: 600px;
+  z-index: 2;
+}
+
+.hero-badge {
+  display: inline-block;
+  color: var(--secondary);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  padding: 10px 15px;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+}
+
+.hero-content h1 {
+  color: var(--text);
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.2;
+  margin: 25px 0;
+}
+
+.hero-content h1 span {
+  color: var(--primary);
+}
+
+.hero-description {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 510px;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.hero-primary-btn,
+.hero-secondary-btn {
+  padding: 14px 23px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero-primary-btn {
+  background: var(--primary);
+  color: white;
+  border: 1px solid var(--primary);
+}
+
+.hero-primary-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(183, 122, 255, 0.3);
+}
+
+.hero-secondary-btn {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.hero-secondary-btn:hover {
+  background: var(--card-bg);
+  border-color: var(--primary);
+}
+
+/* Highlights */
+.hero-highlights {
+  display: flex;
+  gap: 25px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.hero-highlights div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-highlights strong {
+  font-size: 19px;
+}
+
+.hero-highlights span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Right Illustration */
+.hero-visual {
+  flex: 1;
+  min-height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.hero-planet {
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 85px;
+  background: radial-gradient(circle at 30% 30%, #49317b, #171632 70%);
+  box-shadow: 0 0 70px rgba(183, 122, 255, 0.25);
+  z-index: 1;
+  animation: floatRocket 4s ease-in-out infinite;
+}
+
+/* Planet Orbits */
+.hero-orbit {
+  position: absolute;
+  border: 1px solid rgba(183, 122, 255, 0.3);
+  border-radius: 50%;
+}
+
+.orbit-one {
+  width: 310px;
+  height: 310px;
+  transform: rotate(-25deg) scaleY(0.55);
+}
+
+.orbit-two {
+  width: 390px;
+  height: 390px;
+  transform: rotate(35deg) scaleY(0.55);
+}
+
+/* Floating Cards */
+.floating-card {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: #171632;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+}
+
+.floating-card > span {
+  font-size: 25px;
+}
+
+.floating-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.floating-card strong {
+  color: white;
+  font-size: 12px;
+}
+
+.floating-card small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.card-top {
+  top: 45px;
+  right: 0;
+}
+
+.card-bottom {
+  bottom: 45px;
+  left: 0;
+}
+
+/* Animation */
+@keyframes floatRocket {
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 70px 6%;
+  }
+
+  .hero-description {
+    margin: auto;
+  }
+
+  .hero-buttons,
+  .hero-highlights {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    width: 100%;
+    min-height: 350px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-highlights {
+    gap: 15px;
+  }
+
+  .hero-planet {
+    width: 155px;
+    height: 155px;
+    font-size: 65px;
+  }
+
+  .orbit-one {
+    width: 240px;
+    height: 240px;
+  }
+
+  .orbit-two {
+    width: 300px;
+    height: 300px;
+  }
+
+  .floating-card {
+    padding: 10px;
+  }
+
+  .card-top {
+    right: -5px;
+  }
+
+  .card-bottom {
+    left: -5px;
+  }
+}
